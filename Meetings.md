@@ -1,4 +1,4 @@
-27.04.2022
+## 27.04.2022
 - build from the information of the last system
 	- What going on in the ED?; What is done in the ED?; Which information show we?
 
@@ -50,7 +50,8 @@ Tasks:
 
 - Meeting at 3 o'clock
 
-03.05.2022
+## 03.05.2022
+
 Problems with the german health system --> how to use it?
 Telephonnumbers 117116; Hotlines unnkown --> provide them to the patient
 UI for Doctors and Patients (costumizing)
