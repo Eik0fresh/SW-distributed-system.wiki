@@ -1,3 +1,29 @@
+## 03.05.2022
+
+Problems with the german health system --> how to use it?
+Telephonnumbers 117116; Hotlines unnkown --> provide them to the patient
+UI for Doctors and Patients (costumizing)
+Reduce number of patient in the ED (overcrowding)
+
+Maybe visit of ED:
+	May 24th, 3pm for one hour at charité
+
+Patient sent feedback from App to database --> doctor can look them up
+different recommandation based on problem
+
+Task: Build prototyp with boxes and lists --> Recommandation --> creates QR-Code 
+--> load it into application of patient --> display data
+
+short questionnaire: How do you feel right now?, Do you take your pills?
+
+diagram: 3 groups (doctor, app-management, patient), what should they see and do
+
+Which framework do we want to use?
+Doctor Interface --> Creates something in the application --> data get at on the Patient
+interface
+
+Docker-System
+
 ## 27.04.2022
 - build from the information of the last system
 	- What going on in the ED?; What is done in the ED?; Which information show we?
@@ -49,29 +75,3 @@ Tasks:
 	- What data are we allowed to use?
 
 - Meeting at 3 o'clock
-
-## 03.05.2022
-
-Problems with the german health system --> how to use it?
-Telephonnumbers 117116; Hotlines unnkown --> provide them to the patient
-UI for Doctors and Patients (costumizing)
-Reduce number of patient in the ED (overcrowding)
-
-Maybe visit of ED:
-	May 24th, 3pm for one hour at charité
-
-Patient sent feedback from App to database --> doctor can look them up
-different recommandation based on problem
-
-Task: Build prototyp with boxes and lists --> Recommandation --> creates QR-Code 
---> load it into application of patient --> display data
-
-short questionnaire: How do you feel right now?, Do you take your pills?
-
-diagram: 3 groups (doctor, app-management, patient), what should they see and do
-
-Which framework do we want to use?
-Doctor Interface --> Creates something in the application --> data get at on the Patient
-interface
-
-Docker-System
