@@ -13,12 +13,12 @@ Assumption:
 - We have a mail server, that we can use
 Workflow: Get mail-address --> create mail with a template engine --> send mail --> user
 ### SMS
-Assumption: We have the number and approval of the patient
-Workflow: Use number --> create message --> send it to a API of a SMS-Server --> user
+- Assumption: We have the number and approval of the patient
+- Workflow: Use number --> create message --> send it to a API of a SMS-Server --> user
 
 ### Web Push Notification
 
 
 ## Framework
-a short comparison between react and flatter (and 2 other)
-https://docs.google.com/document/d/1-H4izUjVYJLSBScF9gfq1SJqJdrXrD3_kDW4IEVnRug/edit?usp=sharing
+<p>a short comparison between react and flatter (and 2 other) <\p>
+<p>https://docs.google.com/document/d/1-H4izUjVYJLSBScF9gfq1SJqJdrXrD3_kDW4IEVnRug/edit?usp=sharing<\p>
