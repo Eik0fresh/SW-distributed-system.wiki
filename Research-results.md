@@ -20,3 +20,5 @@ Workflow: Use number --> create message --> send it to a API of a SMS-Server -->
 
 
 ## Framework
+a short comparison between react and flatter (and 2 other)
+https://docs.google.com/document/d/1-H4izUjVYJLSBScF9gfq1SJqJdrXrD3_kDW4IEVnRug/edit?usp=sharing
