@@ -1,4 +1,9 @@
 ## 06.05.2022
+- Noel presented the questions on the first draft of a prototyp system
+- Application used as information of the patient and information transmission between Patient and House doctor
+- QR-Code on the side of the patients (Name, etc.)
+- Get pdf-File if QR-Code is scanned --> Protection/Security
+- Patient get pack of documents from the ED --> maybe digitalize (assume they have the data digital) --> get the data from the hospital system (KISS) --> patient can bring the data to the house doctor --> convert data in the application to pdf
 
 ## 03.05.2022
 
