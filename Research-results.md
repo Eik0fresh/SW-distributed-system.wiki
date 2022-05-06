@@ -20,7 +20,7 @@ Workflow: Get mail-address --> create mail with a template engine --> send mail 
 
 
 ## Framework
-a short comparison between react and flatter (and 2 other) [here](https://docs.google.com/document/d/1-H4izUjVYJLSBScF9gfq1SJqJdrXrD3_kDW4IEVnRug/edit?usp=sharing)
+a short comparison between react and flatter (and 2 other) [here](https://docs.google.com/document/d/1-H4izUjVYJLSBScF9gfq1SJqJdrXrD3_kDW4IEVnRug/edit?usp=sharing). After short discussion, we will use flutter+dart for client development.
 
 # QR Code
-Based on Google's library ZXing, which is an open-source, multi-format 1D/2D barcode image processing library implemented in Java, with ports to other languages. (https://github.com/zxing/zxing)
+Based on Google's library ZXing, which is an open-source, multi-format 1D/2D barcode image processing library implemented in Java, with ports to other languages(https://github.com/zxing/zxing), to achieve QR-code scanning, generating, decoding or other functions we need. 
