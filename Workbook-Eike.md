@@ -5,3 +5,9 @@ Everything of the prototyping process.
 ## Architecture
 The architecture of the prototyped services is presented in the following figure. It consists of a Controller to receive the HTTP-Requests of the Client. If many different services are planed, Kafka could be used to establish the communication between the different microservices. The use of Debezium is just an idea, if we want to share data between potential different microservices.
 ![microserviceArchitecture](https://user-images.githubusercontent.com/39055879/167125241-8caa4fba-2ba0-4624-a451-6f7fbe883af6.jpg)
+
+## Database
+The database would be implemented with PostgreSQL. Database schema is added later.
+
+## Deployment
+The backend would be deployed locally with Docker. Each database and service would have own containers.
