@@ -20,5 +20,4 @@ Workflow: Get mail-address --> create mail with a template engine --> send mail 
 
 
 ## Framework
-<p>a short comparison between react and flatter (and 2 other) <\p>
-<p>https://docs.google.com/document/d/1-H4izUjVYJLSBScF9gfq1SJqJdrXrD3_kDW4IEVnRug/edit?usp=sharing<\p>
+a short comparison between react and flatter (and 2 other) [here](https://docs.google.com/document/d/1-H4izUjVYJLSBScF9gfq1SJqJdrXrD3_kDW4IEVnRug/edit?usp=sharing)
