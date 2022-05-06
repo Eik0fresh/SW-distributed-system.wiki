@@ -5,9 +5,9 @@
 - Get pdf-File if QR-Code is scanned --> Protection/Security
 - Patient get pack of documents from the ED --> maybe digitalize (assume they have the data digital) --> get the data from the hospital system (KISS) --> patient can bring the data to the house doctor --> convert data in the application to pdf
 
-- What framework?
+**What framework?**
 
-- Backend deployment? --> Externel server and install it, apply it to a server within the charité, they install everything that we need
+**Backend deployment?** --> Externel server and install it, apply it to a server within the charité, they install everything that we need
 
 ## 03.05.2022
 
