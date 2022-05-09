@@ -15,8 +15,10 @@ Workflow: Get mail-address --> create mail with a template engine --> send mail 
 ### SMS
 - Assumption: We have the number and approval of the patient
 - Workflow: Use number --> create message --> send it to a API of a SMS-Server --> user
-
 ### Web Push Notification
+- Need: Broadcaster (e.g., Firebase Cloud Messaging, Morzilla Push Service) and identify for each phone
+- Workflow: create message --> use phone identifier and sent data to FCM --> FCM sents message to phone determined by identifier
+- Advantage: Short and Easy implementation in Spring Boot and in Flutter; Can be used to sent all phones, which have the application installed, a message
 
 
 ## Framework
