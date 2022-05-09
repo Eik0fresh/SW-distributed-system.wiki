@@ -3,8 +3,9 @@ Add all your done work and experiences, as well as your researches. This informa
 # Prototyping
 Everything of the prototyping process.
 ## Backend
-Small issues with git. Do not let me create the branch for the backend issue in git.
-Start creating the RestControllers to receive and proceed HTTP-Requests
+- Small issues with git. Do not let me create the branch for the backend issue in git --> Problem with name conventions
+- Creating RestControllers to receive and proceed HTTP-Requests
+- Annotation @ResponseBody --> creates automatically a JSON object as Response
 
 ### Architecture
 The architecture of the prototyped services is presented in the following figure. It consists of a Controller to receive the HTTP-Requests of the Client. If many different services are planed, Kafka could be used to establish the communication between the different microservices. The use of Debezium is just an idea, if we want to share data between potential different microservices.
