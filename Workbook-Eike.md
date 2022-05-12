@@ -8,6 +8,7 @@ Everything of the prototyping process.
 - Annotation @ResponseBody --> creates automatically a JSON object as Response
 
 ## API
+All methods are for the prototyp. They are **not** a complete representation of the final product.
 ### Create Patient
 | | Value |
 | ----------- | ----------- |
@@ -22,7 +23,7 @@ Everything of the prototyping process.
 | URL| localhost:8080/patient/createFeedback|
 | Method| POST |
 | Input | class FeedbackDto {Long patient_id; Long diagnosis_id; String feedback}|
-| Output| HTTP-Status code|
+| Output| ID of the created Feedback|
 
 ### Create Doctor
 | | Value |
