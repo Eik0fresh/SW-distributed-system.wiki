@@ -36,9 +36,9 @@ All methods are for the prototyp. They are **not** a complete representation of 
 ### Get Feedback
 | | Value |
 | ----------- | ----------- |
-| URL| localhost:8080/doctor/getFeedback|
-| Method| POST |
-| Input | class GetFeedbackDto {Long patient_id; Long diagnosis_id}|
+| URL| localhost:8080/doctor/getFeedback?doctor_id=<doctor_id>|
+| Method| GET|
+| Input | id of the doctor within the URL |
 | Output| class FeedbackDto {Long patient_id; Long diagnosis_id; String feedback}|
 
 ### Create Diagnosis
