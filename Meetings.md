@@ -2,7 +2,7 @@
 - Prototyp backend and client presented
 - README.MD of backend changed
 Example of Flutter HTTP-Request:
-Future<http.Response> createAlbum(String title) {
+`Future<http.Response> createAlbum(String title) {
     return http.post(
         Uri.parse('http://localhost:8080/doctor/createDoctor'),
         headers: <String, String>{
@@ -13,7 +13,7 @@ Future<http.Response> createAlbum(String title) {
         'surname': Taegener,
         }),
     );
-}
+}`
 
 ## 06.05.2022
 - Noel presented the questions on the first draft of a prototyp system
