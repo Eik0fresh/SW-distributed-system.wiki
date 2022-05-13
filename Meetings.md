@@ -1,5 +1,6 @@
 ## 13.05.2022
 - Prototyp backend and client presented
+- README.MD of backend changed
 
 ## 06.05.2022
 - Noel presented the questions on the first draft of a prototyp system
