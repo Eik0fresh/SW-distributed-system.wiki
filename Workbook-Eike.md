@@ -14,7 +14,7 @@ All methods are for the prototyp. They are **not** a complete representation of 
 | ----------- | ----------- |
 | URL| localhost:8080/patient/createPatient|
 | Method| POST |
-| Input | class PatientDto {String firstname; String surname}|
+| Input | {"firstname": "Eike","surname": "Taegener"} |
 | Output| patient ID of the created patient|
 
 ### Create Feedback
@@ -22,7 +22,7 @@ All methods are for the prototyp. They are **not** a complete representation of 
 | ----------- | ----------- |
 | URL| localhost:8080/patient/createFeedback|
 | Method| POST |
-| Input | class FeedbackDto {Long patient_id; Long diagnosis_id; String feedback}|
+| Input | {"patient_id": 0,"diagnosis_id": 0,"feedback": "Die Behandlung war super angenehm. Gerne wieder!"}|
 | Output| ID of the created Feedback|
 
 ### Create Doctor
@@ -30,15 +30,15 @@ All methods are for the prototyp. They are **not** a complete representation of 
 | ----------- | ----------- |
 | URL| localhost:8080/doctor/createDoctor|
 | Method| POST |
-| Input | class DoctorDto {String firstname; String surname}|
+| Input | {"firstname": "Eike","surname": "Taegener"} |
 | Output| doctor ID of the created doctor|
 
 ### Get Feedback
 | | Value |
 | ----------- | ----------- |
-| URL| localhost:8080/doctor/getFeedback?doctor_id=<doctor_id>|
+| URL|http://localhost:8080/doctor/getFeedback?doctor_id=0|
 | Method| GET|
-| Input | id of the doctor within the URL |
+| Input ||
 | Output| class FeedbackDto {Long patient_id; Long diagnosis_id; String feedback}|
 
 ### Create Diagnosis
@@ -46,7 +46,7 @@ All methods are for the prototyp. They are **not** a complete representation of 
 | ----------- | ----------- |
 | URL| localhost:8080/diagnosis/createDiagnosis|
 | Method| POST |
-| Input | class DiagnosisDto {Long patient_id; Long doctor_id; String diagnosis}|
+| Input | {"patient_id": 0,"doctor_id": 0,"diagnosis": "Test diagnosis for patient"}|
 | Output| ID of the created diagnosis|
 
 ## Architecture
