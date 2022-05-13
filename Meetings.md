@@ -1,3 +1,6 @@
+## 13.05.2022
+- Prototyp backend and client presented
+
 ## 06.05.2022
 - Noel presented the questions on the first draft of a prototyp system
 - Application used as information of the patient and information transmission between Patient and House doctor
