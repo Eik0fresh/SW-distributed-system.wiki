@@ -5,7 +5,12 @@ Questions by Noel:
 
 # Prototype for client
 
+Here is a simple flow chart:
+
 ```mermaid
-flowchart LR
-    Start --> Stop
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
