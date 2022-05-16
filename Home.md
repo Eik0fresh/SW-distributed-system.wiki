@@ -1,1 +1,1 @@
-Welcome to the SW-disributed-system wiki!
+Welcome to the SW-distributed-system wiki!
