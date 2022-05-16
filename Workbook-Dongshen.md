@@ -5,9 +5,6 @@ Questions by Noel:
 
 # Prototype for client
 ```mermaid
-graph LR;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+flowchart LR
+    Start --> Stop
 ```
