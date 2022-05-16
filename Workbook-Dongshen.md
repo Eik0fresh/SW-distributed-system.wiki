@@ -4,6 +4,7 @@ Questions by Noel:
 - admin: this might be tricky but would it be possible to have a "cms" that allows the admin to create new feedback elements for the doctor to send out or edit old elements? One element example would be "medication usage" or "pain score"
 
 # Prototype for client
+
 ```mermaid
 flowchart LR
     Start --> Stop
