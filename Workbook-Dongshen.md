@@ -1,4 +1,3 @@
-mermaid: true
 
 Questions by Noel:
 - patient registers after scanning qr code, thus he/she might be able to click "consent to data collection" at the same time?
@@ -13,7 +12,14 @@ Here is a simple flow chart:
 graph LR
     Homepage-->Doctor
     Homepage-->Patient
-    Patient-->Signup
-    Patient-->Login
+    Patient-->PatientSignup
+    Patient-->PatientLogin
     Patient-->Help
+    PatientLogin-->PatientHomepage
+    PatientHomepage-->SendFeedback
+    PatientHomepage-->PatientInformation
+    Doctor-->DoctorLogin
+    DoctorLogin-->DoctorHomepage
+    DoctorHomepage-->CreateDiagnosis
+    DoctorHomepage-->GetFeedback
 ```
