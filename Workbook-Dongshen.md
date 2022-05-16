@@ -8,10 +8,10 @@ Questions by Noel:
 Here is a simple flow chart:
 
 ```mermaid
-graph LR；
-    Homepage-->Doctor;
-    Homepage-->Patient;
-    Patient-->Signup;
-    Patient-->Login;
-    Patient-->Help;
+graph LR
+    Homepage-->Doctor
+    Homepage-->Patient
+    Patient-->Signup
+    Patient-->Login
+    Patient-->Help
 ```
