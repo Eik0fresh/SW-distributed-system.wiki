@@ -1,3 +1,5 @@
+mermaid: true
+
 Questions by Noel:
 - patient registers after scanning qr code, thus he/she might be able to click "consent to data collection" at the same time?
 - doctor requests specific feedback, meaning he/she can decide what feedback to collect from patient(s)
