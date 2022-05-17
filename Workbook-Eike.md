@@ -7,6 +7,15 @@ Everything of the prototyping process.
 - Creating RestControllers to receive and proceed HTTP-Requests
 - Annotation @ResponseBody --> creates automatically a JSON object as Response
 
+## Occured problems:
+- http-request could not send if the http is missing
+- Connection between prototyp frontend and backend due to falsly implemented request bodies
+- Deployment problems due to wired clone of the project
+
+## New learned:
+- If API are implemented, clear definition needed
+- Http request with Json to API --> automatically convertion from json to object, if attributes match
+
 ## API
 All methods are for the prototyp. They are **not** a complete representation of the final product.
 ### Create Patient
