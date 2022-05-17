@@ -5,6 +5,21 @@ TODO:
 - What is the dataflow?
 - Where it is stored?
 - Feedback of Noel
+24.05, 3 p.m. U9, Institute of Tropical Medicine and International Health, Berlin
+PCR Monday(23.05) 10a.m.(selected) in Mitte
+
+Discussion:
+- Patient after ED, give guidance, qrcode, PDF
+- Message from doctor to patient, and get feedback
+- Reminder in backend Profile for patient
+- register and qr-code
+- doctor generate qr and patient get information
+- real information with example provided next week
+- usebility and security: API from hospital with http, server safety, 
+- register methods: qr code, password, birthday
+- generate qr code automaticlly, doctor print it, link with ID, and other information
+
+
 
 ## 13.05.2022
 - Prototyp backend and client presented
