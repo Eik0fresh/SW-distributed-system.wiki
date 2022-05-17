@@ -1,3 +1,11 @@
+## 17.05.2022
+TODO:
+- Develop workflows
+- Which client see what?
+- What is the dataflow?
+- Where it is stored?
+- Feedback of Noel
+
 ## 13.05.2022
 - Prototyp backend and client presented
 - README.MD of backend changed
