@@ -4,5 +4,20 @@ On the 19th of may, we had a group meeting (Noel, Dongshen, Florian, Eike), wher
 The requirements are grouped into functional (functionalities) and non-functional (e.g., security). Each requirement then is derived into issues/stories. These are then used to implement the requirement in a coordinated way.
 
 ## Functional
+* Doctor creates patient
+* Doctor creates guidance
+* Diagnosis pulled from KIS (Krankenhaus-Informationssystem)
+* Doctor creates QR-Code, scan by patient
+* Patient gets guidance, and diagnosis (KIS), general information (numbers 116, 117, etc.)
+* Patient can creates a pdf-file based on the diagnosis
+* Patient receives reminder based on guidance (special questions ("Schmerzmitteleffizienzabfrage"))
+* Patient sends feedback (based on the guidance)
+
+Maybe:
+* Patient creates QR-Code --> scanned by ED-entry (shortcut)
 
 ## Non-functional
+* Patient do not create twice (interna ID of KIS), use maybe hashCode() --> own system and KIS the same
+* Data-security
+* encryption/SSL, JWT (Connection with KIS --> JWT send to device --> used to authenticate)
+* Usability
