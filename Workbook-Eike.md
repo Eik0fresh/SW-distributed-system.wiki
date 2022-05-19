@@ -2,6 +2,8 @@ Add all your done work and experiences, as well as your researches. This informa
 
 # Prototyping
 Everything of the prototyping process.
+
+Flutter: CORS-Error --> https://stackoverflow.com/questions/65630743/how-to-solve-flutter-web-api-cors-error-only-with-dart-code
 ## Backend
 - Small issues with git. Do not let me create the branch for the backend issue in git --> Problem with name conventions
 - Creating RestControllers to receive and proceed HTTP-Requests
