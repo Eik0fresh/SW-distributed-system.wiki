@@ -5,10 +5,11 @@ We need different data. Following four objects are needed: Patient, Doctor, Diag
 * **Diagnosis**: Patient, Doctor, Diagnosis, (Guidance), Date
 * **Feedback**: Diagnosis, Feedback, Date, Guidance
 
-Diagnosis --> Request KIS with ID --> get the information --> don't save within extra system <-- "Arztbrief"
-Feedback --> additional informations (Guidance, Feedback, etc.)
-Feedback: all informations to patients, guidance, house doctor visit? 
-automatic questions from system to patient (after a week or so)
+Changes:
+* Diagnosis --> Request KIS with ID --> get the information --> don't save within extra system <-- "Arztbrief"
+* Feedback --> additional informations (Guidance, Feedback, etc.)
+* Feedback: all informations to patients, guidance, house doctor visit? 
+* automatic questions from system to patient (after a week or so)
 
 
 ## ER-Diagram
