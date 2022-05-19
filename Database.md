@@ -7,7 +7,7 @@ We need different data. Following four objects are needed: Patient, Doctor, Diag
 * **Feedback**: Diagnosis, Feedback, Date, Guidance
 
 Changes:
-* Diagnosis --> Request KIS with ID --> get the information --> don't save within extra system <-- "Arztbrief" (*Maybe with ICD-Code*)
+* Diagnosis --> Request KIS with ID --> get the information --> don't save within extra system <-- "Arztbrief" (*Maybe with ICD- and OPS-Codes*)
 * Feedback --> additional informations (Guidance, Feedback, etc.)
 * Feedback: all informations to patients, guidance, house doctor visit? 
 * automatic questions from system to patient (after a week or so)
