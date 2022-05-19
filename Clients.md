@@ -4,17 +4,23 @@
 Login, Settings, QR-Code reader, PDF-converter, Security (JWT, Encryption, etc.), Informations about house doctor and hospital 
 
 # Patient
-```flow
-st=>start: Start
-op=>operation: Your Operation
-cond=>condition: Yes or No?
-e=>end
 
-st->op->cond
-cond(yes)->e
-cond(no)->op
-​```
+```mermaid
+  graph LR;
+      Login with QR-code-->Get Diagnosis;
+      Login with Email and birthday-->Get Diagnosis;
+      Get Diagnosis-->Send Feedback;
+      Get Diagnosis-->Link to Doctolib?;
+```
 
 # Doctor
+
+```mermaid
+  graph LR;
+      Login-->Create Diagnosis;
+      Login-->Get Feedback;
+      Create Diagnosis-->Generate QR-code;
+```
+
 
 # CMS
