@@ -22,7 +22,7 @@ New proporsal:
 * **Questions**: Question, Format
 * **Answers**: Answer
 
-## Definition of the tables:
+## Definition of tables
 **Patient** is the database table to store the data of the patient. These data are gathered from the KIS in first place. The patient can change data in the application (e.g., mail). The synchronization of the local patient and the KIS-patient is realized with a same, unique key for both systems.
 
 **Doctor** is the databse table to store the data of the doctor. The data are gathered of the KIS. A center (ED) is mapped to each doctor. The doctor can change data in the application (e.g., mail).
