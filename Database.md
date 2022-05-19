@@ -1,4 +1,3 @@
-# Database
 Old proporsal:
 We need different data. Following four objects are needed: Patient, Doctor, Diagnosis, Feedback. Each of these objects have different attributes:
 * **Patient**: Firstname, Surname, Sex, Birth date, Contact (Mail or Telephone)
