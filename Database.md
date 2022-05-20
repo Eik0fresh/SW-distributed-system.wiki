@@ -42,7 +42,7 @@ New proporsal:
 Diagnosis and doctor pulled from the system KIS
 
 Different versions are presented. --> How the database changed over time.
-### Version #2
+#### Version #2
 ![ER-Database](https://user-images.githubusercontent.com/39055879/169486481-82e69325-9558-4c7c-a1dd-068ee19ac912.jpg)
 
 #### Version #1
