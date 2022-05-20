@@ -42,6 +42,9 @@ New proporsal:
 Diagnosis and doctor pulled from the system KIS
 
 Different versions are presented. --> How the database changed over time.
+### Version #2
+![ER-Database](https://user-images.githubusercontent.com/39055879/169486481-82e69325-9558-4c7c-a1dd-068ee19ac912.jpg)
+
 #### Version #1
 ![ER-Database](https://user-images.githubusercontent.com/39055879/169038750-2c0920a3-09ee-46e7-b762-1accfef962ed.jpg)
 
@@ -50,6 +53,13 @@ For the relational model, we have two approaches which are based on the architec
 
 ### Microservices-based architecture (used)
 Different versions are presented. --> How the database changed over time.
+
+#### Version #2
+For a microservices-based architecture we assign a database to each service. For this application, we could have three databases/services (Patient, Doctor, Diagnosis, Feedback).
+_(feedbacks.feedback means database schema feedbacks and database table feedback)_
+![RelationalModel-Database-Micro](https://user-images.githubusercontent.com/39055879/169492108-85b6bd04-6970-4576-a6af-281cfe53c255.jpg)
+
+
 #### Version #1
 For a microservices-based architecture we assign a database to each service. For this application, we could have three databases/services (Patient, Doctor, and Diagnosis).
 ![RelationalModel-Database-Micro](https://user-images.githubusercontent.com/39055879/169094988-31961bcf-ade6-4174-9fd6-46a8cc9a8964.jpg)
