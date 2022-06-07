@@ -21,3 +21,7 @@ Maybe:
 * Data-security
 * encryption/SSL, JWT (Connection with KIS --> JWT send to device --> used to authenticate)
 * Usability
+
+# Overview of the interaction of different parts
+![Graphically-Overview](https://user-images.githubusercontent.com/39055879/172328420-62ed18ca-5540-4502-9647-24ec027fcf85.jpg)
+
