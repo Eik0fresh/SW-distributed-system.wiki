@@ -1,3 +1,25 @@
+## 17.06.2022
+- Query methods: Input ID, output complete object
+- Database models are correct?
+- Use DTOs as RequestBodies and not Database Entity Models
+- Documentation des Codes (For what is this method, what is the purpose, what is the input and output)
+- Start with the Flutter UI
+- Without **Hamburger menu** for Flutter UI (each page one functionality); Menu side by side
+- If we deliver data to the client, use ResponseEntity<?> (compare in feedbacks GuidanceController)
+- For each task (implemented stuff), create a new branch from ed-application (if inter-service communication is finished)
+
+Florian:
+- Ziplin
+- Start of the Flutter UI without hamburger menu
+
+Dongshen:
+- Refinement of the implemented funtions (e.g., query: id as input and patientDto as output)
+- Documentation of the code
+
+Eike:
+- Refinement of the implemented funtions (query: id as input and patientDto as output)
+- Documentation of kafka functionalities
+
 ## 17.05.2022
 TODO:
 - Develop workflows
