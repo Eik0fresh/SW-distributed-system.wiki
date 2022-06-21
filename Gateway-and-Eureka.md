@@ -31,6 +31,15 @@ The destiny URL needs to contain the name of the docker container because all se
 ### Annotation for Eureka server and Eureka client
 Eureka needs an server, where all clients can connect to. This server is indicated through the annotation `@EnableEurekaServer`. The clients are indicated with the annotation `@EnableEurekaClient`.
 
+### Necessary changes on the host system
+Before the system is started the following DNS entries should be set:
+
+DNS Name: ed-gateway, IP: 127.0.0.1
+
+windows: https://support.managed.com/kb/a683/how-to-modify-your-hosts-file-so-you-can-work-on-a-site-that-is-not-yet-live.aspx
+linux: https://www.tecmint.com/setup-local-dns-using-etc-hosts-file-in-linux/
+macos: https://www.mactip.net/how-to-edit-the-hosts-file-on-a-mac/
+
 ## Lessons Learned
 * Each service and the gateway need to be registered within the service discovery module
 * The redirected URLs are not matched with localhost. Instead use the container name
