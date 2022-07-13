@@ -4,6 +4,11 @@ This server is publicly open and can be accessed from everyone. It uses the **FH
 - [HAPI FHIR Interface](http://hapi.fhir.org/)
 - [Documentation of HAPI FHIR](https://hapifhir.io/hapi-fhir/docs/)
 
+## Data:
+- DiagnosticReport.class --> Diagnostische Maßnahmen
+- - Contains Observation.class, Patient.class
+- Condition.class --> Diagnosis
+
 ## Implications for our project
 We need to gather data of the KIS (Krankenhaus InformationsSystem). For that, we have to use the FHIR-standard as well. To use the FHIR-standard we have to add four different maven projects to the pom.xml:
 `
