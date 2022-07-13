@@ -6,7 +6,7 @@ This server is publicly open and can be accessed from everyone. It uses the **FH
 
 ## Data:
 - DiagnosticReport.class --> Diagnostische Maßnahmen
-- - Contains Observation.class, Patient.class
+  - Contains Observation.class, Patient.class
 - Condition.class --> Diagnosis
 
 ## Implications for our project
