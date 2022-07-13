@@ -1,5 +1,7 @@
 ## What Framework do we use?
 
+For the diagnosis: Map a guidance to a ICD-10 code
+
 ## Requirements
 Login, Settings, QR-Code reader, PDF-converter, Security (JWT, Encryption, etc.), Informations about house doctor and hospital 
 
